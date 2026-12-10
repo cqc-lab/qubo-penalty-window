@@ -26,8 +26,8 @@ identifiers:
     value: "10.5281/zenodo.24281103"
     description: "Concept DOI (all versions)"
   - type: doi
-    value: "10.5281/zenodo.24439283"
-    description: "Version v1.0.5"
+    value: "10.5281/zenodo.25072688"
+    description: "Version v1.0.6"
 license: MIT
 keywords:
   - quantum annealing
