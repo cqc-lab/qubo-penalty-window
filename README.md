@@ -1,7 +1,7 @@
 # The penalty window collapses on quantum annealing hardware
 
 Code and data for *The Penalty Window Collapses on Quantum Annealing Hardware: A Scaling Variable and a
-Sample-Based Rule for Penalty Weights in Constrained QUBO* (J. Cho, M. Lee, I. Kim, D. Lee).
+Sample-Based Rule for Penalty Weights in Constrained QUBO* (M. Lee, J. Cho, Y. Kim, I. Kim, D. Lee).
 
 Repository: https://github.com/cqc-lab/qubo-penalty-window  
 Archive: [doi:10.5281/zenodo.24281103](https://doi.org/10.5281/zenodo.24281103) (all versions; v1.0.5 is

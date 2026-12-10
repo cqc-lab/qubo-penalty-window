@@ -3,11 +3,14 @@ message: "If you use this code or data, please cite the paper (details will be a
 title: "The penalty window collapses on quantum annealing hardware: code and data"
 type: software
 authors:
+  - family-names: Lee
+    given-names: Minjae
+    affiliation: Kangwon National University
   - family-names: Cho
     given-names: Junhwan
     affiliation: Kangwon National University
-  - family-names: Lee
-    given-names: Minjae
+  - family-names: Kim
+    given-names: Yideun
     affiliation: Kangwon National University
   - family-names: Kim
     given-names: Insung
