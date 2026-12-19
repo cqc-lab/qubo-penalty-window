@@ -1,7 +1,7 @@
 """Large instances (n = 50-100) re-run at effective temperatures calibrated to the hardware.
 
 large.py emulates the QPU at beta = 5 (condition C3). The hardware fits give beta_eff of 1.9-3.1 for chain lengths
-2-3.9 and roughly beta_eff * chain length = 6-7.5 (paper, Table 5). Clique embeddings of K50, K75 and K100 on
+2-3.9 and roughly beta_eff * chain length = 6-7.5 (paper, Table C3). Clique embeddings of K50, K75 and K100 on
 Advantage_system4 need chains of mean length 5.8, 7.8 and 9.8; minorminer embeddings of the random 6-regular
 instances need 2.3-3.4. We therefore re-run every method at beta in BETAS (sigma = 0, as in the direct fit),
 reusing the reference values lam_ref and E_ref of large.py, so only the QPU-like condition changes.
